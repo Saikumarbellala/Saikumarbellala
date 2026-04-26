@@ -2,7 +2,7 @@
 <h3 align="center">🎯 Aspiring Data Analyst | Power BI | SQL | Excel | Python</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F70000&center=true&vCenter=true&width=435&lines=Data+Analyst+in+the+Making;Power+BI+Dashboard+Developer;F1+Data+Enthusiast+🏎️;Always+Learning+New+Skills!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F70000&center=true&vCenter=true&width=435&lines=Data+Analyst+in+the+Making;Power+BI+Dashboard+Developer;Always+Learning+New+Skills!" alt="Typing SVG" />
 </p>
 
 ---
